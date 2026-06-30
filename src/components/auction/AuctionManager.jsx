@@ -10,7 +10,7 @@ import {
   addDoc,
 } from "firebase/firestore";
 
-import { db } from "../../services/firebase";
+import { db } from "@/services/firebase";
 
 export default function AuctionManager() {
   const [auction, setAuction] = useState(null);
