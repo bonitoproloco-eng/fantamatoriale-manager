@@ -1,0 +1,45 @@
+.btn{
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:12px 24px;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+}
+
+.btn-primary{
+
+    background:var(--secondary);
+
+    color:white;
+
+}
+
+.btn-success{
+
+    background:var(--success);
+
+    color:white;
+
+}
+
+.btn-warning{
+
+    background:var(--warning);
+
+    color:white;
+
+}
+
+.btn-danger{
+
+    background:var(--danger);
+
+    color:white;
+
+}

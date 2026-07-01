@@ -39,17 +39,28 @@ export default function PlayerList() {
 
   const callPlayer = async (player) => {
     await updateDoc(
-      doc(db, "auction", "current"),
-      {
-        status: "open",
-        currentPlayerId: player.id,
-        currentPlayerName: `${player.nome} ${player.cognome}`,
-        currentBid: 0,
-        leadingCoachId: "",
-        timeRemaining: 15,
-	lastBidTime: null,
-      }
-    );
+  doc(db, "auction", "current"),
+  {
+    status: "open",
+    showCaptains: false,   // 👈 AGGIUNGI QUESTA RIGA
+
+    currentPlayerId: player.id,
+    currentPlayerName: `${player.nome} ${player.cognome}`,
+
+    currentBid: 0,
+
+    leadingCoachId: "",
+    leadingCoachName: "",
+
+    winnerCoachId: "",
+    lastWinnerCoach: "",
+    lastWinnerName: "",
+    lastWinnerPrice: 0,
+
+    timeRemaining: 15,
+    lastBidTime: null,
+  }
+);
 
     alert(`${player.nome} ${player.cognome} chiamato`);
   };
